@@ -1,0 +1,22 @@
+export const categories = {
+  1: { name: "Smartphones", slug: "smartphones" },
+  2: { name: "Laptops", slug: "laptops" },
+  3: { name: "Computer Accessories", slug: "computer-accessories" },
+  4: { name: "Headphones", slug: "headphones" },
+  5: { name: "Cameras", slug: "cameras" },
+  6: { name: "Tablets", slug: "tablets" },
+  7: { name: "Webcams", slug: "webcams" },
+  8: { name: "Gaming Consoles", slug: "gaming-consoles" },
+  9: { name: "Monitors", slug: "monitors" },
+  10: { name: "Storage Devices", slug: "storage-devices" },
+  11: { name: "Networking Equipment", slug: "networking-equipment" },
+  12: { name: "Office Furniture", slug: "office-furniture" },
+  13: { name: "Docking Stations", slug: "docking-stations" },
+  14: { name: "Cables & Adapters", slug: "cables-and-adapters" },
+  15: { name: "Power Banks", slug: "power-banks" },
+  16: { name: "Printers", slug: "printers" },
+  17: { name: "Bags & Cases", slug: "bags-and-cases" },
+  18: { name: "Microphones", slug: "microphones" },
+  19: { name: "Streaming Gear", slug: "streaming-gear" },
+  20: { name: "Office Electronics", slug: "office-electronics" }
+};

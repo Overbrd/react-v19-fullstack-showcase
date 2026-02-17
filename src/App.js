@@ -1,26 +1,31 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import ProductList from "./pages/ProductList";
+import ProductDetail from "./pages/ProductDetail";
+import CategoryPage from "./pages/CategoryPage";
+import HomePage from "./pages/HomePage";
+import Layout from "./components/Layout";
+import AllProducts from "./pages/AllProducts";
+import SupplierPage from "./pages/SupplierPage";
+import NotFound from "./pages/NotFound";
+import SupplierDirectory from "./pages/SupplierDirectory";
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        {/* Layout wrapper */}
+        <Route element={<Layout />}>
+          <Route path="/" element={<HomePage />} />
+          <Route path="all-products" element={<AllProducts />} />
+		  <Route path="/products" element={<ProductList />} />
+          <Route path="/category/:slug" element={<CategoryPage />} />
+          <Route path="/:categorySlug/:productSlug" element={<ProductDetail />} />
+		  <Route path="supplier/:supplierSlug" element={<SupplierPage />} />
+		  <Route path="suppliers" element={<SupplierDirectory />} />
+		  <Route path="*" element={<NotFound />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   );
 }
 
-export default App;
